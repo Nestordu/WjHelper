@@ -1,10 +1,38 @@
 {
   "meta": {
-    "last_scrape_at": "2026-12-20T03:00:15.349666+00:00",
+    "last_scrape_at": "2026-12-21T03:22:26.353430+00:00",
     "source": "TapTap 官方公告",
     "feed_url": "https://www.taptap.cn/app/521534/topic?type=official"
   },
   "codes": [
+    {
+      "code": "冬夜庆典[/b]",
+      "reward": "",
+      "level_requirement": 9,
+      "level_note": "大熔炉等级大于等于9级",
+      "start_time": "2026-12-21T02:41:46+00:00",
+      "end_time": "",
+      "valid_until_display": "",
+      "other_requirements": "大熔炉等级大于等于9级",
+      "announcement_title": "活动预告｜【冬夜庆典】即将开启",
+      "topic_id": "55832851",
+      "source": "https://www.taptap.cn/moment/884025512173765029",
+      "date_added": "2026-12-21T03:22:01.252772+00:00"
+    },
+    {
+      "code": "熊先生来啦[/b]",
+      "reward": "",
+      "level_requirement": 9,
+      "level_note": "大熔炉等级大于等于9级",
+      "start_time": "2026-12-20T04:33:12+00:00",
+      "end_time": "",
+      "valid_until_display": "",
+      "other_requirements": "大熔炉等级大于等于9级",
+      "announcement_title": "更新公告｜熊先生带着礼物来咯！",
+      "topic_id": "55814748",
+      "source": "https://www.taptap.cn/moment/883691166317412546",
+      "date_added": "2026-12-21T03:22:01.684381+00:00"
+    },
     {
       "code": "[b]兑换码：丰收与欢宴[/b]",
       "reward": "",
