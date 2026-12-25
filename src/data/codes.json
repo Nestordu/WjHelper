@@ -1,10 +1,24 @@
 {
   "meta": {
-    "last_scrape_at": "2026-12-24T04:20:40.642447+00:00",
+    "last_scrape_at": "2026-12-25T04:00:26.354831+00:00",
     "source": "TapTap 官方公告",
     "feed_url": "https://www.taptap.cn/app/521534/topic?type=official"
   },
   "codes": [
+    {
+      "code": "铃儿响叮当[/b]",
+      "reward": "",
+      "level_requirement": 9,
+      "level_note": "大熔炉等级达到9级",
+      "start_time": "2026-12-25T02:17:43+00:00",
+      "end_time": "2026-12-27T15:59:00+00:00",
+      "valid_until_display": "2026-12-27T23:59:00+08:00",
+      "other_requirements": "大熔炉等级达到9级",
+      "announcement_title": "内含兑换码｜铃铛轻响，炉边有份礼物等你拆！",
+      "topic_id": "55910917",
+      "source": "https://www.taptap.cn/moment/885469011976915156",
+      "date_added": "2026-12-25T04:00:04.123710+00:00"
+    },
     {
       "code": "冬夜庆典[/b]",
       "reward": "",
