@@ -1,10 +1,24 @@
 {
   "meta": {
-    "last_scrape_at": "2027-01-01T04:49:23.721204+00:00",
+    "last_scrape_at": "2027-01-02T04:17:17.607670+00:00",
     "source": "TapTap 官方公告",
     "feed_url": "https://www.taptap.cn/app/521534/topic?type=official"
   },
   "codes": [
+    {
+      "code": "[b]元旦快乐[/b]",
+      "reward": "",
+      "level_requirement": 9,
+      "level_note": "大熔炉等级达到9级",
+      "start_time": "2027-01-01T06:34:06+00:00",
+      "end_time": "2027-01-03T15:59:00+00:00",
+      "valid_until_display": "2027-01-03T23:59:00+08:00",
+      "other_requirements": "大熔炉等级达到9级",
+      "announcement_title": "内含兑换码｜元旦的第一缕光，和一份新年礼物",
+      "topic_id": "56068897",
+      "source": "https://www.taptap.cn/moment/888070248450753778",
+      "date_added": "2027-01-02T04:16:57.311104+00:00"
+    },
     {
       "code": "晨辉新程[/b]",
       "reward": "",
